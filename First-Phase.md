@@ -27,6 +27,10 @@ Identify weaknesses of inner-city public transport and individual traffic by usi
 * **A:** A an arbitrary place which is hard to **get away from** since all public transport station are far away OR 
 B a point of interest that has a high travel distance (time) to a public transport station
 
+---
+
+* **Q:** Where are Jelbi stations?
+
 ## Approach A - badly connected starting position
 * get position of all public transport stations
 * estimate how far you can walk in a given time t (what is an acceptable walking distance?)
